@@ -1,0 +1,33 @@
+In C all variables must be declared before they are used, usually at the beginning of the function before any executable statements.
+
+- A declaration announces the properties of variables; it consists of a type name and list of variables, such as.
+            int fahr, celcius;
+            int lower, upper, step;
+
+      int (integers) - list integers.
+                     - in 16 bits(32 bit machines)
+                     - (lies between -33768 and + 32767) 
+      float - lists floating point values
+            - float is typically 32 bit quantity,
+            - with at least six significant digits & magnitude.
+      char - character - a single byte
+      short - short integer.
+      long - long integer.
+      double - double-precision floating point.
+- The sizes of these objects are machine-dependent
+- There are also arrays, structures and unions of these basic types, pointer to them, and functions that return them.
+
+NOTE: printf is not part of C language; there is no input or output defined in C itself. printf is just a useful function from standard library of funtions that are normally accessible to C programs.
+
+printf - writes output
+scanf - reads input
+
+
+NOTE: If an arithmetic operator has integer operands, an integer operation is performed.
+
+** Symbolic Constants
+- It is bad to bury 'magic numbers' like 300 and 20 in a program;
+- They convey little information to someone who might have read theprogram later and they are hard to change in a systematic way.
+
+- a #define line defines a symbolic name or symbolic constant to be a particular string characters:
+* a #define name replacement_text
